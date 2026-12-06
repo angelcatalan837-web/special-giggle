@@ -1,0 +1,299 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #243b35;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #b9d5c5;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #e5eee8;
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #243b35;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 550px;
+    margin: 0 auto 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #243b35;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #45685b;
+}
+
+.content {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.content h2 {
+    color: #243b35;
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: #243b35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+}
+
+
+/* REFERENCES PAGE */
+
+.references-page {
+    background-color: #f5f7f4;
+    padding: 50px 20px;
+    min-height: 500px;
+}
+
+.references-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.references-container h2 {
+    color: #214438;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.references-intro {
+    text-align: center;
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 35px;
+    line-height: 1.7;
+}
+
+.reference-card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-left: 5px solid #315c4b;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.reference-card h3 {
+    color: #315c4b;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.reference-card p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.reference-card a {
+    color: #246b55;
+    text-decoration: underline;
+}
+
+.reference-card a:hover {
+    color: #183d30;
+}
+
+/* FIX HOME PAGE SIZE */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+header {
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero {
+    width: 100%;
+    min-height: auto;
+    padding: 45px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.main-image {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    object-fit: contain;
+}
+
+.content {
+    width: 100%;
+    padding: 35px 20px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.content h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.content p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+}
+
+@media screen and (max-width: 768px) {
+    .hero {
+        padding: 35px 15px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .main-image {
+        max-width: 100%;
+    }
+
+    .content {
+        padding: 30px 18px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
+
+/* COMPACT HEADER */
+
+header {
+    padding: 12px 5px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 25px;
+    margin: 5px 0 12px;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: nowrap;
+}
+
+nav a {
+    font-size: 12px;
+    padding: 3px 0;
+    white-space: nowrap;
+}
+
+@media screen and (max-width: 480px) {
+    nav {
+        gap: 9px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+}
